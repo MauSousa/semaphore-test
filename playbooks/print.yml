@@ -7,6 +7,3 @@
     - name: Say hello
       ansible.builtin.debug:
         msg: "Hello semaphore ui in branch test"
-
-    - name: Say Bye
-      ansible.builtin.import_playbook: bye.yml
