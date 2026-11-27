@@ -1,0 +1,9 @@
+---
+
+- name: Print Hello
+  hosts: localhost
+  gather_facts: false
+  tasks:
+    - name: Say Bye
+      ansible.builtin.debug:
+        msg: "Bye semaphore ui in branch test"
