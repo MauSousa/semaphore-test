@@ -1,6 +1,6 @@
 ---
 
-- name: Print Hello
+- name: Print GoodBye
   hosts: localhost
   gather_facts: false
   tasks:
